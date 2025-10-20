@@ -1,0 +1,21 @@
+.about-page {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+.about-intro h1 {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-intro p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
